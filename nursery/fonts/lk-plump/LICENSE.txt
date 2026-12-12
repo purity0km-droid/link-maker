@@ -1,0 +1,61 @@
+LK Plump (fonts/lk-plump/)
+==========================
+
+This folder contains a Modified Version of "07にくまるフォント" (07 Nikumaru Font), Version 1.00,
+by Fontna.com / Kato Masashi (http://www.fontna.com/blog/nikumaru_font.html),
+a derived work of M+ OUTLINE FONTS (M+ TESTFLIGHT).
+
+What was changed (2026-12-12):
+- renamed to "LK Plump" (the original names and the Reserved Font Names are not used)
+- hinting removed
+- split into WOFF2 subsets by Unicode range for use as a web font (faces-800.css)
+
+The font is licensed under the M+ FONT LICENSE (below), as the original is.
+
+このフォルダのフォントは、フォントなの「07にくまるフォント」を名前を変え、
+Web フォントとして使うために分けた物です。元と同じく M+ のライセンスで配ります。
+
+Copyright notices
+-----------------
+Copyright (C) 2002-2014 M+ FONTS PROJECT
+Copyright (C) 2014 Fontna.com
+Copyright (C) 2014 Kato Masashi
+
+
+M+ FONT LICENSE (LICENSE_E)
+---------------------------
+M+ FONTS                                Copyright (C) 2002-2014 M+ FONTS PROJECT
+
+-
+
+LICENSE_E
+
+
+
+
+These fonts are free software.
+Unlimited permission is granted to use, copy, and distribute them, with
+or without modification, either commercially or noncommercially.
+THESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.
+
+
+http://mplus-fonts.sourceforge.jp/mplus-outline-fonts/
+
+
+M+ FONT LICENSE (LICENSE_J)
+---------------------------
+﻿M+ FONTS                                Copyright (C) 2002-2014 M+ FONTS PROJECT
+
+-
+
+LICENSE_J
+
+
+
+
+これらのフォントはフリー（自由な）ソフトウエアです。
+あらゆる改変の有無に関わらず、また商業的な利用であっても、自由にご利用、
+複製、再配布することができますが、全て無保証とさせていただきます。
+
+
+http://mplus-fonts.sourceforge.jp/
