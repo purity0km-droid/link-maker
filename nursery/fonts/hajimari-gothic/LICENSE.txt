@@ -1,0 +1,20 @@
+HajimariGothic (fonts/hajimari-gothic/)
+=======================================
+
+This folder contains "始まりゴシック" (HajimariGothic) Regular, Version 000.000 (beta version),
+by daredemotypo / Dare-demo Iie (FontHangyaku).
+Source: https://www.fontspace.com/hajimari-gothic-font-f156492
+
+License: Freeware (as shown on the FontSpace page, and in the info.txt bundled with the download:
+"license: Freeware").
+
+The font file is distributed as it is: not renamed, not subset, not converted (400/Hajimarigothic-Yq92o.ttf).
+faces-400.css only declares it as a web font.
+
+このフォルダのフォントは、daredemotypo（Dare-demo Iie / FontHangyaku）さんの「始まりゴシック」です。
+FontSpace の表示と同梱の info.txt でフリーウェアとされている物を、名前も中身も変えずにそのまま置いています。
+配布元の規約が変わって使えなくなったときは、取り下げます。
+
+Copyright notice
+----------------
+Copyright (c) 2026, Dare-demo Iie (FontHangyaku)
